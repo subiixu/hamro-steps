@@ -1,12 +1,14 @@
-{
-  "description": "a shared family step count tracker app",
-  "id": "p_hamro-steps",
-  "name": "Hamro Steps",
-  "permissions": "auto",
-  "stack": "Swift, SwiftUI, HealthKit, XcodeGen, Convex (TypeScript), APNs",
-  "stage": "idea",
-  "checks": [
-    "scripts/check-ios.sh",
-    "scripts/check-backend.sh"
-  ]
-}
+description: "a shared family step count tracker app"
+id: "p_hamro-steps"
+name: "Hamro Steps"
+permissions: "auto"
+stack: "Swift, SwiftUI, HealthKit, XcodeGen, Convex (TypeScript), APNs"
+stage: "idea"
+checks:
+  - "scripts/check-ios.sh"
+  - "scripts/check-backend.sh"
+plugins:
+  - name: "sumi"
+    source: "list"
+    title: "Sumi"
+    version: "0.4.0"
