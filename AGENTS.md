@@ -149,3 +149,7 @@ icons in the Settings sidebar`), or write `none touched`.
 Then say in the terminal that you've handed off, and name the file. If you get
 more instructions for the same task later, update the same handoff file
 instead of starting a new one.
+
+<!-- plugin:idea-build -->
+When a merge adds, removes or renames a main screen or area, update `.araniko/plugins/idea-build/project.md`.
+<!-- /plugin:idea-build -->
