@@ -48,7 +48,7 @@ Read this before adding or changing anything the user sees. The test for every c
 - No purple, indigo or violet, no gradient from one colour to another, no gradient text.
 - No glow, coloured shadows, blurred colour blobs or neon borders. No custom glass panels: the system's Liquid Glass stays on floating and tappable controls only, never on tiles.
 - No orbs except `OrbLoader` while something is loading.
-- No emoji anywhere in the UI: not in headings, buttons, labels, lists, empty states, reactions or the logo.
+- No emoji in the app's own UI: not in headings, buttons, labels, lists, empty states or the logo. The five feed reactions (PRD F14) and emoji a person types into their own name or status are content, not decoration: they stay.
 - No tiny uppercase or monospace labels above headings. Monospace is for the invite code only.
 - No copy about how the app is built: its stack, its backend, its build, or words lifted from a prompt.
 - No pulsing dots, "Live" or "Online" badges or made-up numbers on things that never change. The "walking now" state shows only while a walk is really running.
