@@ -153,3 +153,7 @@ instead of starting a new one.
 <!-- plugin:idea-build -->
 When a merge adds, removes or renames a main screen or area, update `.araniko/plugins/idea-build/project.md`.
 <!-- /plugin:idea-build -->
+
+<!-- plugin:anti-slop-ui -->
+Before adding or changing anything the user sees (screens, components, styles, copy), read `.araniko/plugins/anti-slop-ui/ui-rules.md` and follow it. Check your change against its "Don't" list before you finish. When a brief from Anti Slop UI asks for a scan, use the `find-slop` skill; when it asks for fixes, use the `fix-slop` skill.
+<!-- /plugin:anti-slop-ui -->

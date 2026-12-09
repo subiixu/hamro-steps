@@ -4,3 +4,6 @@ convex-tutorial/
 handoffs/.nayo/
 handoffs/.jev/
 handoffs/nayo.local.conf
+# plugin:anti-slop-ui
+.araniko/plugins/anti-slop-ui/findings.json
+# /plugin:anti-slop-ui
