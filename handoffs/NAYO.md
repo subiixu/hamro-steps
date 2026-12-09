@@ -292,7 +292,7 @@ untracked `handoffs/nayo.local.conf` (setup writes it and adds it to
 
 Notes stay shared: one file per project, in the main checkout, which
 `araniko notes list` reads whichever checkout you're in. An older `handoffs/jarvis.local.conf`
-(`JARVIS_OWNER`, `JARVIS_ROLE`, `JARVIS_OPEN`) still counts when there's no
+(`NAYO_OWNER`, `NAYO_ROLE`, `NAYO_OPEN`) still counts when there's no
 `nayo.local.conf`.
 
 ## Team projects
