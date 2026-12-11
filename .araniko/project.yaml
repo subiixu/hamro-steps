@@ -19,7 +19,7 @@ plugins:
   - name: "idea-build"
     source: "list"
     title: "Idea Build"
-    version: "0.1.1"
+    version: "0.1.2"
   - name: "sumi"
     source: "list"
     title: "Sumi"

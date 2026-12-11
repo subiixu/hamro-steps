@@ -6,8 +6,8 @@ rebuild "what's pending" by searching the handoff folders. Before Nayo
 stops, this file must hold everything a fresh session needs: the user may
 clear Nayo after a long idle.
 
-Nayo session: s_6e9db6e6
-Usage band: green (5h 9% used, 16:34)
+Nayo session: s_e6f75d30
+Usage band: green (the 5-hour window has reset since the last reading (3030 min ago), 19:59)
 
 ## Questions for the user
 - manual test (redesign, largest text): Settings › Accessibility › Larger Text at max, then scroll Health how-to, goal presets, Family settings People + Remove, status expiry chips, Change name or goal, Delete account. Nothing cut off or unreachable? (second opinion on phase 2 flagged these as unchecked)
@@ -27,7 +27,6 @@ Usage band: green (5h 9% used, 16:34)
 ## Waiting on Nayo
 
 ## To-do
-- Rules worker s_b2df7dd5 (merged afcdb9a) may still be open: aranikod dropped term/spawn calls on 2026-12-09 ("closed the connection"); close it once `araniko term list` answers. The scan (T-46) ran as a Nayo subagent for that reason; its brief `handoffs/briefs/2026-12-09-1700-anti-slop-scan.md` was never spawned.
 - `handoffs/bin/nayo send`/`read <id>` print the usage text instead of acting (seen 2026-11-14); use `araniko term send/read` meanwhile.
 - TESTFLIGHT_URL in web/invite/index.html (and InviteMessage.installURL in the app) once the user has a public TestFlight link.
 - Context: PRD = docs/PRD.md; Convex dev deployment harmless-dolphin-642 (env set); web live at https://subiixu.github.io/hamro-steps/.
